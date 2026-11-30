@@ -1,0 +1,21 @@
+# Local Android tooling and IDE settings
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+.cxx/
+.externalNativeBuild/
+
+# Signing material and local credentials
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+.env
+.env.*
+
+# Local logs and system files
+*.log
+.DS_Store
+Thumbs.db
