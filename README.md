@@ -67,3 +67,7 @@ Android Studio 工程，JDK 17、Gradle 8.9、AGP 8.7.3，compile/target SDK 35�
 布局处理参考：[Android 官方安全区域说明](https://developer.android.com/develop/ui/views/layout/edge-to-edge)。录屏遵循 [MediaProjection 授权与前台服务要求](https://developer.android.com/media/grow/media-projection)。
 
 作者：爷爷兵法
+
+## 许可证
+
+LanHUD 项目源码采用 GNU 通用公共许可证第 3 版（GPL-3.0-only）。详见 [LICENSE](LICENSE)。第三方组件沿用各自的许可证。
